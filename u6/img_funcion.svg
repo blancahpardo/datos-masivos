@@ -6,9 +6,9 @@
 
   <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#3A322A">
     <rect x="60" y="140" width="170" height="60" rx="6" fill="#D9CBB0" stroke="#7A6F5C" stroke-width="1.5"/>
-    <text x="145" y="175" text-anchor="middle" font-family="Courier New, monospace">neologismos_enero.csv</text>
+    <text x="145" y="175" text-anchor="middle" font-size="10" font-family="Courier New, monospace">neologismos_enero.csv</text>
     <rect x="60" y="215" width="170" height="60" rx="6" fill="#D9CBB0" stroke="#7A6F5C" stroke-width="1.5"/>
-    <text x="145" y="250" text-anchor="middle" font-family="Courier New, monospace">neologismos_febrero.csv</text>
+    <text x="145" y="250" text-anchor="middle" font-size="10" font-family="Courier New, monospace">neologismos_febrero.csv</text>
   </g>
 
   <path d="M230 165 C 280 165 280 200 320 200" stroke="#7A6F5C" stroke-width="1.5" fill="none"/>

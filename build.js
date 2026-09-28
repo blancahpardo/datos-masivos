@@ -120,8 +120,10 @@ main { max-width:1200px; margin:0 auto; padding:48px 4vw 60px; }
 .view.fullbleed { max-width:none; margin:0 -4vw; padding:0; }
 .view.fullbleed .fb-bar { display:flex; align-items:center; justify-content:space-between; gap:14px; padding:12px 4vw; background:var(--claro); border-bottom:1.5px solid var(--humo); flex-wrap:wrap; }
 .view.fullbleed .fb-bar h2 { margin:0; font-size:18px; }
+.fb-titlebox { text-align:right; }
+.fb-author { margin:2px 0 0; font-size:12px; color:var(--gris); font-style:italic; }
 .view.fullbleed .html-frame { width:100%; height:calc(100vh - 58px); border:none; border-radius:0; display:block; }
-.view.fullbleed .video-frame { width:100%; max-height:none; height:calc(100vh - 58px); border-radius:0; margin-top:0; display:block; }
+.view.fullbleed .video-frame { width:100%; max-height:none; height:calc(100vh - 135px); border-radius:0; margin-top:0; display:block; }
 @media (max-width:600px) { .view.fullbleed .html-frame { height:calc(100vh - 92px); } .view.fullbleed .video-frame { height:calc(100vh - 92px); } }
 .img-frame { display:block; width:100%; height:auto; border-radius:8px; box-shadow:0 2px 10px rgba(159,177,186,.28); }
 .img-caption { font-size:11px; color:var(--humo); text-align:center; margin-top:10px; font-style:italic; }
@@ -182,7 +184,9 @@ main { max-width:1200px; margin:0 auto; padding:48px 4vw 60px; }
 .im-rail-icon { font-size:16px; }
 .im-rail-label { font-size:9.5px; font-weight:bold; color:var(--gris); max-width:62px; text-align:center; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .im-rail-btn.active .im-rail-label { color:var(--azul); }
-.im-chapter { animation:imFadeIn .25s ease; max-width:740px; }
+.im-chapter { animation:imFadeIn .25s ease; }
+.view.im-view { max-width:none; margin:0 -4vw; padding:0 3vw; }
+.view.im-view .im-block-p, .view.im-view .im-block-ul, .view.im-view .im-block-ol { font-size:15.5px; }
 .im-sub-body > .im-block-p:first-child::first-letter { font-family:Georgia,'Times New Roman',serif; font-size:2.6em; font-weight:bold; float:left; line-height:.85; padding:4px 6px 0 0; color:var(--amar); }
 .im-reveal-more-toggle { display:inline-flex; align-items:center; gap:6px; background:#fff; border:1.5px dashed var(--humo); color:var(--azul); font-size:12.5px; font-weight:bold; border-radius:20px; padding:8px 16px; cursor:pointer; font-family:Arial,Helvetica,sans-serif; margin:2px 0 18px; }
 .im-reveal-more-toggle:hover { border-color:var(--azul); background:var(--claro); }
@@ -514,7 +518,7 @@ function buildVideoView(viewKey, tema) {
   return `<div id="view-${viewKey}" class="view sub-view fullbleed" hidden>
   <div class="fb-bar">
     <button class="back-btn" data-back="hub">← Volver</button>
-    <h2>${esc(label)} · ${esc(tema.titleShort)}</h2>
+    <div class="fb-titlebox"><h2>${esc(label)} · ${esc(tema.titleShort)}</h2><p class="fb-author">Dr.ª Blanca Hernández Pardo</p></div>
   </div>
   <video class="video-frame" src="${cfg.file}" controls controlsList="nodownload noremoteplayback" disablePictureInPicture oncontextmenu="return false" preload="metadata"></video>
 </div>`;
@@ -551,7 +555,7 @@ function buildInteractiveManualView(viewKey, tema) {
   // sets pdfViewKey on each one to point at its own PDF.
   const pdfKey = cfg.pdfViewKey || 'manual';
   const pdfFile = (tema.views[pdfKey] && tema.views[pdfKey].exists) ? tema.views[pdfKey].file : '';
-  return `<div id="view-${viewKey}" class="view sub-view" hidden>
+  return `<div id="view-${viewKey}" class="view sub-view im-view" hidden>
   <button class="back-btn" data-back="hub">← Volver</button>
   <div id="im-root-${viewKey}" class="im-root" data-pdf="${esc(pdfFile)}"></div>
 </div>`;
@@ -685,6 +689,7 @@ function buildTopicHtml(tema) {
     document.querySelectorAll(".view").forEach(function(v) { v.hidden = true; });
     var el = document.getElementById(id) || document.getElementById("view-" + id);
     if (el) el.hidden = false;
+    window.scrollTo(0, 0);
   }
 
   function shuffle(arr) {

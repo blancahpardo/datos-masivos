@@ -16,7 +16,7 @@
     <text x="175" y="288" text-anchor="middle" font-size="11" fill="#F6E4D6" font-family="Arial, Helvetica, sans-serif">criterio de éxito</text>
   </g>
 
-  <text x="335" y="245" text-anchor="middle" font-size="26" fill="#7A6F5C">→</text>
+  <text x="312" y="245" text-anchor="middle" font-size="26" fill="#7A6F5C">→</text>
 
   <g>
     <rect x="335" y="160" width="230" height="150" rx="6" fill="#4F7A57" fill-opacity="0.9" stroke="#3E6146" stroke-width="2"/>
@@ -27,7 +27,7 @@
     <text x="450" y="288" text-anchor="middle" font-size="11" fill="#E4EEE1" font-family="Arial, Helvetica, sans-serif">viene y su calidad</text>
   </g>
 
-  <text x="610" y="245" text-anchor="middle" font-size="26" fill="#7A6F5C">→</text>
+  <text x="587" y="245" text-anchor="middle" font-size="26" fill="#7A6F5C">→</text>
 
   <g>
     <rect x="610" y="160" width="230" height="150" rx="6" fill="#3A322A" fill-opacity="0.92" stroke="#1E1812" stroke-width="2"/>
@@ -50,7 +50,7 @@
     <text x="725" y="490" text-anchor="middle" font-size="11" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">sobre los datos ya listos</text>
   </g>
 
-  <text x="610" y="465" text-anchor="middle" font-size="26" fill="#7A6F5C">←</text>
+  <text x="587" y="465" text-anchor="middle" font-size="26" fill="#7A6F5C">←</text>
 
   <g>
     <rect x="335" y="380" width="230" height="150" rx="6" fill="#B5A88F" fill-opacity="0.55" stroke="#7A6F5C" stroke-width="2"/>
@@ -60,7 +60,7 @@
     <text x="450" y="490" text-anchor="middle" font-size="11" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">al problema de la fase 1?</text>
   </g>
 
-  <text x="335" y="465" text-anchor="middle" font-size="26" fill="#7A6F5C">←</text>
+  <text x="312" y="465" text-anchor="middle" font-size="26" fill="#7A6F5C">←</text>
 
   <g>
     <rect x="60" y="380" width="230" height="150" rx="6" fill="#B5A88F" fill-opacity="0.55" stroke="#7A6F5C" stroke-width="2"/>
