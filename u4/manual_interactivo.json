@@ -212,7 +212,7 @@
         },
         {
           "type": "p",
-          "text": "Para que la sesión de clase no dependa de que todo el grupo descargue a la vez varios cientos de megabytes por la misma conexión wifi, la descarga se hace como tarea previa, igual que la lectura de este manual: antes de la sesión del cuaderno principal, con el entorno virtual `.venv` ya activado, cada alumno ejecuta una vez el código de carga del *dataset* (conjunto de datos; indicado en el propio cuaderno de clase). La librería `datasets` guarda automáticamente una copia local la primera vez que se ejecuta, en una carpeta de caché que gestiona ella misma; no hace falta descargar manualmente ningún archivo ni indicar ninguna ruta, y el mismo código funciona igual en Windows, macOS o Linux, tanto en un ordenador personal como en uno del aula."
+          "text": "Antes de ejecutar ese bloque hay que descargar el dataset una sola vez: con el entorno virtual .venv ya activado, se ejecuta el código de carga del *dataset* (conjunto de datos; indicado en el propio cuaderno de clase). La librería `datasets` guarda automáticamente una copia local la primera vez que se ejecuta, en una carpeta de caché que gestiona ella misma; no hace falta descargar manualmente ningún archivo ni indicar ninguna ruta, y el mismo código funciona igual en Windows, macOS o Linux, tanto en un ordenador personal como en uno del aula."
         }
       ],
       "subsections": []
