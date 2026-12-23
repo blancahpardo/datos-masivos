@@ -251,7 +251,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "El *boxplot*, o diagrama de caja, resume una distribución con muy pocos trazos y resulta idóneo para comparar grupos. Se debe a Tukey, y {{cite:mcgill1978}}McGill *et al.* (1978){{/cite}} describieron variantes que todavía se usan."
+       "text": "El *boxplot*, o diagrama de caja, resume una distribución con muy pocos trazos y resulta idóneo para comparar grupos. Se debe a {{cite:tukey1977}}Tukey (1977){{/cite}}, y desde entonces se han propuesto numerosas variantes ({{cite:estybanfield2003}}Esty y Banfield, 2003{{/cite}})."
       },
       {
        "type": "reveal_group",
@@ -620,6 +620,10 @@
    "text": "Cleveland, W. S. y McGill, R. (1984). Graphical perception: Theory, experimentation, and application to the development of graphical methods. *Journal of the American Statistical Association, 79*(387), 531-554. https://doi.org/10.1080/01621459.1984.10478080"
   },
   {
+   "key": "estybanfield2003",
+   "text": "Esty, W. W. y Banfield, J. D. (2003). The box-percentile plot. *Journal of Statistical Software, 8*(17), 1-14. https://doi.org/10.18637/jss.v008.i17"
+  },
+  {
    "key": "franconeri2021",
    "text": "Franconeri, S. L., Padilla, L. M., Shah, P., Zacks, J. M. y Hullman, J. (2021). The science of visual data communication: What works. *Psychological Science in the Public Interest, 22*(3), 110-161. https://doi.org/10.1177/15291006211051956"
   },
@@ -642,10 +646,6 @@
   {
    "key": "matejka2017",
    "text": "Matejka, J. y Fitzmaurice, G. (2017). Same stats, different graphs: Generating datasets with varied appearance and identical statistics through simulated annealing. En *Proceedings of the 2017 CHI Conference on Human Factors in Computing Systems* (pp. 1290-1294). ACM. https://doi.org/10.1145/3025453.3025912"
-  },
-  {
-   "key": "mcgill1978",
-   "text": "McGill, R., Tukey, J. W. y Larsen, W. A. (1978). Variations of box plots. *The American Statistician, 32*(1), 12-16. https://doi.org/10.1080/00031305.1978.10479236"
   },
   {
    "key": "mckinney2010",
