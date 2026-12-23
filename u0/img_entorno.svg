@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" font-family="Arial, Helvetica, sans-serif">
+<rect width="960" height="540" fill="#F1E7D6"/>
+<rect x="16" y="16" width="928" height="508" fill="none" stroke="#B8A98F" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="480.0" y="54.0" font-size="13" fill="#9E3328" text-anchor="middle" font-weight="bold" letter-spacing="3">UNIDAD 0</text>
+<text x="480.0" y="86.0" font-size="27" fill="#1F1A14" text-anchor="middle" font-weight="bold" font-family="Georgia, serif">Un entorno por proyecto</text>
+<text x="480.0" y="113.0" font-size="14.5" fill="#1F1A14" text-anchor="middle">Cada proyecto conserva las versiones que necesita</text>
+<text x="480.0" y="510.0" font-size="11.5" fill="#6B5E4E" text-anchor="middle" font-style="italic">© Dra. Blanca Hernández Pardo · Datos Masivos · elaboración propia</text>
+<rect x="60" y="150" width="840" height="300" rx="10" fill="none" stroke="#B8A98F" stroke-width="1.6"/>
+<text x="80.0" y="178.0" font-size="15" fill="#6B5E4E" text-anchor="start" font-weight="bold">Tu ordenador</text>
+<rect x="90" y="200" width="235" height="210" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M90 208 q0 -8 8 -8 h219 q8 0 8 8 v36 h-235 z" fill="#6B5E4E"/>
+<text x="207.5" y="229.0" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Python del sistema</text>
+<text x="207.5" y="270.0" font-size="14" fill="#1F1A14" text-anchor="middle">Se deja tal como está. Aquí no</text>
+<text x="207.5" y="288.5" font-size="14" fill="#1F1A14" text-anchor="middle">se instala ninguna librería del</text>
+<text x="207.5" y="307.0" font-size="14" fill="#1F1A14" text-anchor="middle">curso.</text>
+<rect x="362" y="200" width="235" height="210" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M362 208 q0 -8 8 -8 h219 q8 0 8 8 v36 h-235 z" fill="#3F6B4C"/>
+<text x="479.5" y="229.0" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">.venv · Datos Masivos</text>
+<text x="479.5" y="270.0" font-size="14" fill="#1F1A14" text-anchor="middle">Pandas reciente</text>
+<text x="479.5" y="288.5" font-size="14" fill="#1F1A14" text-anchor="middle">Jupyter</text>
+<text x="479.5" y="307.0" font-size="14" fill="#1F1A14" text-anchor="middle">Matplotlib y Seaborn</text>
+<text x="479.5" y="325.4" font-size="14" fill="#1F1A14" text-anchor="middle"></text>
+<text x="479.5" y="343.9" font-size="14" fill="#1F1A14" text-anchor="middle">Es el entorno que activas en</text>
+<text x="479.5" y="362.4" font-size="14" fill="#1F1A14" text-anchor="middle">esta asignatura</text>
+<rect x="634" y="200" width="235" height="210" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M634 208 q0 -8 8 -8 h219 q8 0 8 8 v36 h-235 z" fill="#B8522B"/>
+<text x="751.5" y="229.0" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">.venv · otro proyecto</text>
+<text x="751.5" y="270.0" font-size="14" fill="#1F1A14" text-anchor="middle">Pandas antiguo</text>
+<text x="751.5" y="288.5" font-size="14" fill="#1F1A14" text-anchor="middle"></text>
+<text x="751.5" y="307.0" font-size="14" fill="#1F1A14" text-anchor="middle">Lo exige un programa de otra</text>
+<text x="751.5" y="325.4" font-size="14" fill="#1F1A14" text-anchor="middle">asignatura</text>
+<text x="480.0" y="480.0" font-size="15" fill="#1F1A14" text-anchor="middle" font-weight="bold">Los dos entornos conviven porque ninguno ve las librerías del otro</text>
+</svg>

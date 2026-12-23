@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 590" width="960" height="590" font-family="Arial, Helvetica, sans-serif">
+<rect width="960" height="590" fill="#F1E7D6"/>
+<rect x="16" y="16" width="928" height="558" fill="none" stroke="#B8A98F" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="480.0" y="54.0" font-size="13" fill="#9E3328" text-anchor="middle" font-weight="bold" letter-spacing="3">UNIDAD 2</text>
+<text x="480.0" y="86.0" font-size="27" fill="#1F1A14" text-anchor="middle" font-weight="bold" font-family="Georgia, serif">De un mensaje anidado a una fila</text>
+<text x="480.0" y="113.0" font-size="14.5" fill="#1F1A14" text-anchor="middle">Ejemplo inventado con la estructura del archivo de prácticas</text>
+<text x="480.0" y="560.0" font-size="11.5" fill="#6B5E4E" text-anchor="middle" font-style="italic">© Dra. Blanca Hernández Pardo · Datos Masivos · elaboración propia</text>
+<rect x="50" y="140" width="400" height="370" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<text x="70.0" y="168.0" font-size="15" fill="#9E3328" text-anchor="start" font-weight="bold">Registro JSON</text>
+<text xml:space="preserve" x="70" y="200" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#1F1A14">{</text>
+<text xml:space="preserve" x="90" y="225" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#B8522B">&quot;id_str&quot;: &quot;1001&quot;,</text>
+<text xml:space="preserve" x="90" y="250" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#1F1A14">&quot;text&quot;: &quot;Taller de lectura</text>
+<text xml:space="preserve" x="90" y="275" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#1F1A14">         en la biblioteca&quot;,</text>
+<text xml:space="preserve" x="90" y="300" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#6B5E4E">&quot;user&quot;: {</text>
+<text xml:space="preserve" x="90" y="325" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#3F6B4C">    &quot;screen_name&quot;: &quot;ana_lee&quot;,</text>
+<text xml:space="preserve" x="90" y="350" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#9E3328">    &quot;location&quot;: &quot;&quot;</text>
+<text xml:space="preserve" x="90" y="375" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#6B5E4E">},</text>
+<text xml:space="preserve" x="90" y="400" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#6B5E4E">&quot;entities&quot;: {</text>
+<text xml:space="preserve" x="90" y="425" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#463D37">    &quot;urls&quot;: [ {...}, {...} ]</text>
+<text xml:space="preserve" x="90" y="450" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#6B5E4E">}</text>
+<text xml:space="preserve" x="70" y="475" font-family="Courier New, monospace" font-size="15" font-weight="bold" fill="#1F1A14">}</text>
+<text x="690.0" y="168.0" font-size="15" fill="#9E3328" text-anchor="middle" font-weight="bold">Fila de la tabla</text>
+<rect x="520" y="185" width="140" height="44" fill="#463D37"/>
+<text x="530.0" y="214.0" font-size="14" fill="#FFFFFF" text-anchor="start" font-weight="bold">Columna</text>
+<rect x="660" y="185" width="250" height="44" fill="#463D37"/>
+<text x="670.0" y="214.0" font-size="14" fill="#FFFFFF" text-anchor="start" font-weight="bold">Valor</text>
+<rect x="520" y="229" width="140" height="44" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="530.0" y="258.0" font-size="14" fill="#1F1A14" text-anchor="start">id_str</text>
+<rect x="660" y="229" width="250" height="44" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="670.0" y="258.0" font-size="14" fill="#B8522B" text-anchor="start" font-weight="bold">1001</text>
+<rect x="520" y="273" width="140" height="44" fill="#F4ECDD" stroke="#B8A98F" stroke-width=".6"/>
+<text x="530.0" y="302.0" font-size="14" fill="#1F1A14" text-anchor="start">texto</text>
+<rect x="660" y="273" width="250" height="44" fill="#F4ECDD" stroke="#B8A98F" stroke-width=".6"/>
+<text x="670.0" y="302.0" font-size="14" fill="#1F1A14" text-anchor="start">Taller de lectura en la biblioteca</text>
+<rect x="520" y="317" width="140" height="44" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="530.0" y="346.0" font-size="14" fill="#1F1A14" text-anchor="start">usuario</text>
+<rect x="660" y="317" width="250" height="44" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="670.0" y="346.0" font-size="14" fill="#3F6B4C" text-anchor="start" font-weight="bold">ana_lee</text>
+<rect x="520" y="361" width="140" height="44" fill="#F4ECDD" stroke="#B8A98F" stroke-width=".6"/>
+<text x="530.0" y="390.0" font-size="14" fill="#1F1A14" text-anchor="start">ubicacion_usuario</text>
+<rect x="660" y="361" width="250" height="44" fill="#F4ECDD" stroke="#B8A98F" stroke-width=".6"/>
+<text x="670.0" y="390.0" font-size="14" fill="#9E3328" text-anchor="start" font-weight="bold">sin_ubicacion</text>
+<rect x="520" y="405" width="140" height="44" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="530.0" y="434.0" font-size="14" fill="#1F1A14" text-anchor="start">num_urls</text>
+<rect x="660" y="405" width="250" height="44" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="670.0" y="434.0" font-size="14" fill="#463D37" text-anchor="start" font-weight="bold">2</text>
+<line x1="456" y1="317" x2="505.0" y2="317.0" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="512,317 501.0,323.0 501.0,311.0"/>
+<text x="715.0" y="478.0" font-size="13.5" fill="#6B5E4E" text-anchor="middle">La ubicación vacía recibe una etiqueta. De las URL solo se</text>
+<text x="715.0" y="495.8" font-size="13.5" fill="#6B5E4E" text-anchor="middle">guarda cuántas hay.</text>
+</svg>

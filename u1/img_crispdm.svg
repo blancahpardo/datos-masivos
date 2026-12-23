@@ -1,78 +1,55 @@
-<svg viewBox="0 0 900 700" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, 'Times New Roman', serif">
-  <rect width="900" height="700" fill="#F1E7D6"/>
-  <rect x="18" y="18" width="864" height="664" fill="none" stroke="#B5A88F" stroke-width="1.5" stroke-dasharray="4 5"/>
-  <text x="450" y="58" text-anchor="middle" font-size="13" letter-spacing="3" fill="#A23B2E" font-family="Arial, Helvetica, sans-serif" font-weight="bold">CRISP-DM · CHAPMAN ET AL. (2000)</text>
-  <text x="450" y="90" text-anchor="middle" font-size="24" fill="#1E1812" font-weight="bold">Las seis fases de un proyecto de datos</text>
-  <text x="450" y="114" text-anchor="middle" font-size="12.5" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">El caso de Ágora FM está hoy en las dos primeras — comprensión del encargo y de los datos</text>
-
-  <!-- 6 stage boxes, 2 rows of 3 -->
-  <!-- row 1: 1,2,3 -->
-  <g>
-    <rect x="60" y="160" width="230" height="150" rx="6" fill="#D2652F" fill-opacity="0.9" stroke="#A23B2E" stroke-width="2"/>
-    <text x="175" y="195" text-anchor="middle" font-size="30" font-weight="bold" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif">1</text>
-    <text x="175" y="228" text-anchor="middle" font-size="15" font-weight="bold" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif">Comprensión</text>
-    <text x="175" y="246" text-anchor="middle" font-size="15" font-weight="bold" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif">del negocio</text>
-    <text x="175" y="272" text-anchor="middle" font-size="11" fill="#F6E4D6" font-family="Arial, Helvetica, sans-serif">Entender el problema y el</text>
-    <text x="175" y="288" text-anchor="middle" font-size="11" fill="#F6E4D6" font-family="Arial, Helvetica, sans-serif">criterio de éxito</text>
-  </g>
-
-  <text x="312" y="245" text-anchor="middle" font-size="26" fill="#7A6F5C">→</text>
-
-  <g>
-    <rect x="335" y="160" width="230" height="150" rx="6" fill="#4F7A57" fill-opacity="0.9" stroke="#3E6146" stroke-width="2"/>
-    <text x="450" y="195" text-anchor="middle" font-size="30" font-weight="bold" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif">2</text>
-    <text x="450" y="228" text-anchor="middle" font-size="15" font-weight="bold" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif">Comprensión</text>
-    <text x="450" y="246" text-anchor="middle" font-size="15" font-weight="bold" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif">de los datos</text>
-    <text x="450" y="272" text-anchor="middle" font-size="11" fill="#E4EEE1" font-family="Arial, Helvetica, sans-serif">Explorar qué hay, de dónde</text>
-    <text x="450" y="288" text-anchor="middle" font-size="11" fill="#E4EEE1" font-family="Arial, Helvetica, sans-serif">viene y su calidad</text>
-  </g>
-
-  <text x="587" y="245" text-anchor="middle" font-size="26" fill="#7A6F5C">→</text>
-
-  <g>
-    <rect x="610" y="160" width="230" height="150" rx="6" fill="#3A322A" fill-opacity="0.92" stroke="#1E1812" stroke-width="2"/>
-    <text x="725" y="195" text-anchor="middle" font-size="30" font-weight="bold" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif">3</text>
-    <text x="725" y="228" text-anchor="middle" font-size="15" font-weight="bold" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif">Preparación</text>
-    <text x="725" y="246" text-anchor="middle" font-size="15" font-weight="bold" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif">de los datos</text>
-    <text x="725" y="272" text-anchor="middle" font-size="11" fill="#D9CBB0" font-family="Arial, Helvetica, sans-serif">Limpiar, transformar,</text>
-    <text x="725" y="288" text-anchor="middle" font-size="11" fill="#D9CBB0" font-family="Arial, Helvetica, sans-serif">estructurar (→ Unidad 2)</text>
-  </g>
-
-  <!-- connector row1->row2 -->
-  <text x="725" y="350" text-anchor="middle" font-size="26" fill="#7A6F5C">↓</text>
-
-  <!-- row 2: 6,5,4 (right to left, so arrows continue the loop visually) -->
-  <g>
-    <rect x="610" y="380" width="230" height="150" rx="6" fill="#B5A88F" fill-opacity="0.55" stroke="#7A6F5C" stroke-width="2"/>
-    <text x="725" y="415" text-anchor="middle" font-size="30" font-weight="bold" fill="#1E1812" font-family="Arial, Helvetica, sans-serif">4</text>
-    <text x="725" y="448" text-anchor="middle" font-size="15" font-weight="bold" fill="#1E1812" font-family="Arial, Helvetica, sans-serif">Modelado</text>
-    <text x="725" y="474" text-anchor="middle" font-size="11" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">Aplicar técnicas de análisis</text>
-    <text x="725" y="490" text-anchor="middle" font-size="11" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">sobre los datos ya listos</text>
-  </g>
-
-  <text x="587" y="465" text-anchor="middle" font-size="26" fill="#7A6F5C">←</text>
-
-  <g>
-    <rect x="335" y="380" width="230" height="150" rx="6" fill="#B5A88F" fill-opacity="0.55" stroke="#7A6F5C" stroke-width="2"/>
-    <text x="450" y="415" text-anchor="middle" font-size="30" font-weight="bold" fill="#1E1812" font-family="Arial, Helvetica, sans-serif">5</text>
-    <text x="450" y="448" text-anchor="middle" font-size="15" font-weight="bold" fill="#1E1812" font-family="Arial, Helvetica, sans-serif">Evaluación</text>
-    <text x="450" y="474" text-anchor="middle" font-size="11" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">¿Los resultados responden</text>
-    <text x="450" y="490" text-anchor="middle" font-size="11" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">al problema de la fase 1?</text>
-  </g>
-
-  <text x="312" y="465" text-anchor="middle" font-size="26" fill="#7A6F5C">←</text>
-
-  <g>
-    <rect x="60" y="380" width="230" height="150" rx="6" fill="#B5A88F" fill-opacity="0.55" stroke="#7A6F5C" stroke-width="2"/>
-    <text x="175" y="415" text-anchor="middle" font-size="30" font-weight="bold" fill="#1E1812" font-family="Arial, Helvetica, sans-serif">6</text>
-    <text x="175" y="448" text-anchor="middle" font-size="15" font-weight="bold" fill="#1E1812" font-family="Arial, Helvetica, sans-serif">Despliegue</text>
-    <text x="175" y="474" text-anchor="middle" font-size="11" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">Poner los resultados a</text>
-    <text x="175" y="490" text-anchor="middle" font-size="11" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">disposición de quien los usa</text>
-  </g>
-
-  <rect x="60" y="560" width="780" height="86" rx="4" fill="#1E1812"/>
-  <text x="450" y="590" text-anchor="middle" font-size="13" fill="#F1E7D6" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Ágora FM está en las fases 1 y 2: encargo y datos, todavía no se prepara ni se analiza nada.</text>
-  <text x="450" y="612" text-anchor="middle" font-size="11.5" fill="#D9CBB0" font-family="Arial, Helvetica, sans-serif">Las fases no son estrictamente lineales: es habitual volver atrás según lo que se descubre.</text>
-
-  <text x="450" y="672" text-anchor="middle" font-size="10.5" fill="#7A6F5C" font-style="italic" font-family="Arial, Helvetica, sans-serif">© Dra. Blanca Hernández Pardo · Datos Masivos · Unidad 1 — elaboración propia a partir de Chapman et al. (2000)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" width="960" height="640" font-family="Arial, Helvetica, sans-serif">
+<rect width="960" height="640" fill="#F1E7D6"/>
+<rect x="16" y="16" width="928" height="608" fill="none" stroke="#B8A98F" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="480.0" y="54.0" font-size="13" fill="#9E3328" text-anchor="middle" font-weight="bold" letter-spacing="3">CRISP-DM · CHAPMAN ET AL. (2000)</text>
+<text x="480.0" y="86.0" font-size="27" fill="#1F1A14" text-anchor="middle" font-weight="bold" font-family="Georgia, serif">Las seis fases de un proyecto de datos</text>
+<text x="480.0" y="113.0" font-size="14.5" fill="#1F1A14" text-anchor="middle">El encargo de Ágora FM ocupa las dos primeras</text>
+<text x="480.0" y="610.0" font-size="11.5" fill="#6B5E4E" text-anchor="middle" font-style="italic">© Dra. Blanca Hernández Pardo · Datos Masivos · elaboración propia a partir de Chapman et al. (2000)</text>
+<rect x="60" y="150" width="260" height="140" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M60 158 q0 -8 8 -8 h244 q8 0 8 8 v36 h-260 z" fill="#B8522B"/>
+<text x="190.0" y="179.0" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">1  Comprensión del encargo</text>
+<text x="190.0" y="220.0" font-size="14" fill="#1F1A14" text-anchor="middle">Qué problema hay que resolver y</text>
+<text x="190.0" y="238.5" font-size="14" fill="#1F1A14" text-anchor="middle">cómo se medirá el éxito</text>
+<rect x="350" y="150" width="260" height="140" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M350 158 q0 -8 8 -8 h244 q8 0 8 8 v36 h-260 z" fill="#B8522B"/>
+<text x="480.0" y="179.0" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">2  Comprensión de los datos</text>
+<text x="480.0" y="220.0" font-size="14" fill="#1F1A14" text-anchor="middle">Qué datos existen, de dónde</text>
+<text x="480.0" y="238.5" font-size="14" fill="#1F1A14" text-anchor="middle">proceden y qué calidad tienen</text>
+<rect x="640" y="150" width="260" height="140" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M640 158 q0 -8 8 -8 h244 q8 0 8 8 v36 h-260 z" fill="#463D37"/>
+<text x="770.0" y="179.0" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">3  Preparación de los datos</text>
+<text x="770.0" y="220.0" font-size="14" fill="#1F1A14" text-anchor="middle">Limpiar, transformar y estructurar</text>
+<rect x="640" y="350" width="260" height="140" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M640 358 q0 -8 8 -8 h244 q8 0 8 8 v36 h-260 z" fill="#463D37"/>
+<text x="770.0" y="379.0" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">4  Modelado</text>
+<text x="770.0" y="420.0" font-size="14" fill="#1F1A14" text-anchor="middle">Aplicar técnicas de análisis a los</text>
+<text x="770.0" y="438.5" font-size="14" fill="#1F1A14" text-anchor="middle">datos preparados</text>
+<rect x="350" y="350" width="260" height="140" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M350 358 q0 -8 8 -8 h244 q8 0 8 8 v36 h-260 z" fill="#463D37"/>
+<text x="480.0" y="379.0" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">5  Evaluación</text>
+<text x="480.0" y="420.0" font-size="14" fill="#1F1A14" text-anchor="middle">¿Responden los resultados al</text>
+<text x="480.0" y="438.5" font-size="14" fill="#1F1A14" text-anchor="middle">problema de la fase 1?</text>
+<rect x="60" y="350" width="260" height="140" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M60 358 q0 -8 8 -8 h244 q8 0 8 8 v36 h-260 z" fill="#463D37"/>
+<text x="190.0" y="379.0" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">6  Puesta en marcha</text>
+<text x="190.0" y="420.0" font-size="14" fill="#1F1A14" text-anchor="middle">El resultado llega a quien lo necesita</text>
+<line x1="320" y1="210" x2="343.0" y2="210.0" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="350,210 339.0,216.0 339.0,204.0"/>
+<line x1="610" y1="210" x2="633.0" y2="210.0" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="640,210 629.0,216.0 629.0,204.0"/>
+<line x1="770" y1="290" x2="770.0" y2="343.0" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="770,350 764.0,339.0 776.0,339.0"/>
+<line x1="640" y1="410" x2="617.0" y2="410.0" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="610,410 621.0,404.0 621.0,416.0"/>
+<line x1="350" y1="410" x2="327.0" y2="410.0" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="320,410 331.0,404.0 331.0,416.0"/>
+<line x1="350" y1="238" x2="327.0" y2="238.0" stroke="#9E3328" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon fill="#9E3328" points="320,238 331.0,232.0 331.0,244.0"/>
+<line x1="640" y1="238" x2="617.0" y2="238.0" stroke="#9E3328" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon fill="#9E3328" points="610,238 621.0,232.0 621.0,244.0"/>
+<line x1="190" y1="350" x2="190.0" y2="297.0" stroke="#9E3328" stroke-width="2" stroke-dasharray="5 4"/>
+<polygon fill="#9E3328" points="190,290 196.0,301.0 184.0,301.0"/>
+<rect x="60" y="516" width="840" height="74" rx="4" fill="#1F1A14" stroke="#1F1A14" stroke-width="1.6"/>
+<text x="480.0" y="546.0" font-size="15.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">El orden no es rígido</text>
+<text x="480.0" y="571.0" font-size="13.5" fill="#E7DAC2" text-anchor="middle">Las flechas discontinuas muestran algunas vueltas atrás habituales</text>
 </svg>

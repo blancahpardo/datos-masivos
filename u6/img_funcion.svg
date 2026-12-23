@@ -1,34 +1,35 @@
-<svg viewBox="0 0 900 380" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, 'Times New Roman', serif">
-  <rect width="900" height="380" fill="#F1E7D6"/>
-  <rect x="16" y="16" width="868" height="348" fill="none" stroke="#B5A88F" stroke-width="1.5" stroke-dasharray="4 5"/>
-  <text x="450" y="50" text-anchor="middle" font-size="12" letter-spacing="2.5" fill="#A23B2E" font-family="Arial, Helvetica, sans-serif" font-weight="bold">DATOS REALES DEL CUADERNO</text>
-  <text x="450" y="78" text-anchor="middle" font-size="20" fill="#1E1812" font-weight="bold">La misma función, sin cambios</text>
-
-  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#3A322A">
-    <rect x="60" y="140" width="170" height="60" rx="6" fill="#D9CBB0" stroke="#7A6F5C" stroke-width="1.5"/>
-    <text x="145" y="175" text-anchor="middle" font-size="10" font-family="Courier New, monospace">neologismos_enero.csv</text>
-    <rect x="60" y="215" width="170" height="60" rx="6" fill="#D9CBB0" stroke="#7A6F5C" stroke-width="1.5"/>
-    <text x="145" y="250" text-anchor="middle" font-size="10" font-family="Courier New, monospace">neologismos_febrero.csv</text>
-  </g>
-
-  <path d="M230 165 C 280 165 280 200 320 200" stroke="#7A6F5C" stroke-width="1.5" fill="none"/>
-  <path d="M230 250 C 280 250 280 215 320 215" stroke="#7A6F5C" stroke-width="1.5" fill="none"/>
-
-  <rect x="325" y="150" width="250" height="100" rx="8" fill="#1E1812"/>
-  <text x="450" y="195" text-anchor="middle" font-size="14" fill="#F1E7D6" font-family="Courier New, monospace" font-weight="bold">generar_informe_mensual()</text>
-  <text x="450" y="222" text-anchor="middle" font-size="11" fill="#D9CBB0" font-family="Arial, Helvetica, sans-serif" font-style="italic">la misma función, sin cambios</text>
-
-  <path d="M575 180 C 620 180 620 155 665 155" stroke="#7A6F5C" stroke-width="1.5" fill="none"/>
-  <path d="M575 220 C 620 220 620 245 665 245" stroke="#7A6F5C" stroke-width="1.5" fill="none"/>
-
-  <g font-family="Arial, Helvetica, sans-serif" font-size="12" fill="#fff">
-    <rect x="670" y="125" width="170" height="60" rx="6" fill="#4F7A57"/>
-    <text x="755" y="152" text-anchor="middle" font-weight="bold">informe</text>
-    <text x="755" y="170" text-anchor="middle" font-weight="bold">Excel</text>
-    <rect x="670" y="215" width="170" height="60" rx="6" fill="#3E6146"/>
-    <text x="755" y="242" text-anchor="middle" font-weight="bold">gráfico</text>
-    <text x="755" y="260" text-anchor="middle" font-weight="bold">resumen</text>
-  </g>
-
-  <text x="450" y="335" text-anchor="middle" font-size="10.5" fill="#7A6F5C" font-style="italic" font-family="Arial, Helvetica, sans-serif">© Dra. Blanca Hernández Pardo · Datos Masivos · Unidad 6 — recreación del diagrama real del manual</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" width="960" height="500" font-family="Arial, Helvetica, sans-serif">
+<rect width="960" height="500" fill="#F1E7D6"/>
+<rect x="16" y="16" width="928" height="468" fill="none" stroke="#B8A98F" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="480.0" y="54.0" font-size="13" fill="#9E3328" text-anchor="middle" font-weight="bold" letter-spacing="3">UNIDAD 6</text>
+<text x="480.0" y="86.0" font-size="27" fill="#1F1A14" text-anchor="middle" font-weight="bold" font-family="Georgia, serif">Una función, muchos meses</text>
+<text x="480.0" y="113.0" font-size="14.5" fill="#1F1A14" text-anchor="middle">El código se escribe una vez; solo cambia el archivo de entrada</text>
+<text x="480.0" y="470.0" font-size="11.5" fill="#6B5E4E" text-anchor="middle" font-style="italic">© Dra. Blanca Hernández Pardo · Datos Masivos · elaboración propia</text>
+<rect x="50" y="165" width="225" height="76" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<text x="162.0" y="197.0" font-size="14.5" fill="#1F1A14" text-anchor="middle" font-weight="bold">neologismos_enero.csv</text>
+<text x="162.0" y="219.0" font-size="13" fill="#6B5E4E" text-anchor="middle">archivo de entrada</text>
+<line x1="278" y1="203" x2="351.6" y2="237.1" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="358,240 345.5,240.8 350.5,229.9"/>
+<rect x="690" y="165" width="220" height="76" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<text x="800.0" y="197.0" font-size="14.5" fill="#1F1A14" text-anchor="middle" font-weight="bold">Informe de enero</text>
+<text x="800.0" y="219.0" font-size="13" fill="#6B5E4E" text-anchor="middle">Excel de dos hojas y gráfico</text>
+<line x1="602" y1="240" x2="679.6" y2="205.8" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="686,203 678.4,212.9 673.5,201.9"/>
+<rect x="50" y="285" width="225" height="76" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<text x="162.0" y="317.0" font-size="14.5" fill="#1F1A14" text-anchor="middle" font-weight="bold">neologismos_febrero.csv</text>
+<text x="162.0" y="339.0" font-size="13" fill="#6B5E4E" text-anchor="middle">archivo de entrada</text>
+<line x1="278" y1="323" x2="353.1" y2="245.0" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="358,240 354.7,252.1 346.0,243.8"/>
+<rect x="690" y="285" width="220" height="76" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<text x="800.0" y="317.0" font-size="14.5" fill="#1F1A14" text-anchor="middle" font-weight="bold">Informe de febrero</text>
+<text x="800.0" y="339.0" font-size="13" fill="#6B5E4E" text-anchor="middle">Excel de dos hojas y gráfico</text>
+<line x1="602" y1="240" x2="681.0" y2="318.1" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="686,323 674.0,319.5 682.4,311.0"/>
+<rect x="362" y="170" width="238" height="140" rx="8" fill="#3F6B4C" stroke="#3F6B4C" stroke-width="1.6"/>
+<text x="481.0" y="215.0" font-size="17" fill="#FFFFFF" text-anchor="middle" font-weight="bold">generar_informe_</text>
+<text x="481.0" y="238.0" font-size="17" fill="#FFFFFF" text-anchor="middle" font-weight="bold">mensual()</text>
+<text x="481.0" y="270.0" font-size="13.5" fill="#FFFFFF" text-anchor="middle">leer · resumir · exportar</text>
+<rect x="60" y="376" width="840" height="74" rx="4" fill="#1F1A14" stroke="#1F1A14" stroke-width="1.6"/>
+<text x="480.0" y="406.0" font-size="15.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Con el archivo de marzo bastará otra llamada</text>
+<text x="480.0" y="431.0" font-size="13.5" fill="#E7DAC2" text-anchor="middle">No se copia ni se modifica ninguna línea de la función</text>
 </svg>

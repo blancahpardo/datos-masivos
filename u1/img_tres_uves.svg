@@ -1,42 +1,35 @@
-<svg viewBox="0 0 900 620" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, 'Times New Roman', serif">
-  <rect width="900" height="620" fill="#F1E7D6"/>
-  <rect x="18" y="18" width="864" height="584" fill="none" stroke="#B5A88F" stroke-width="1.5" stroke-dasharray="4 5"/>
-  <text x="450" y="58" text-anchor="middle" font-size="13" letter-spacing="3" fill="#A23B2E" font-family="Arial, Helvetica, sans-serif" font-weight="bold">LAS TRES UVES · LANEY (2001)</text>
-  <text x="450" y="92" text-anchor="middle" font-size="24" fill="#1E1812" font-weight="bold">¿Cuándo un archivo es un problema de datos masivos?</text>
-
-  <!-- Volumen -->
-  <g>
-    <circle cx="185" cy="280" r="118" fill="#D2652F" fill-opacity="0.15" stroke="#D2652F" stroke-width="2.5"/>
-    <text x="185" y="242" text-anchor="middle" font-size="34">📦</text>
-    <text x="185" y="278" text-anchor="middle" font-size="19" font-weight="bold" fill="#A23B2E">VOLUMEN</text>
-    <text x="185" y="303" text-anchor="middle" font-size="12" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">cantidad de datos que hay</text>
-    <text x="185" y="319" text-anchor="middle" font-size="12" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">que almacenar y procesar</text>
-  </g>
-
-  <!-- Variedad -->
-  <g>
-    <circle cx="450" cy="280" r="118" fill="#4F7A57" fill-opacity="0.15" stroke="#4F7A57" stroke-width="2.5"/>
-    <text x="450" y="242" text-anchor="middle" font-size="34">🧩</text>
-    <text x="450" y="278" text-anchor="middle" font-size="19" font-weight="bold" fill="#3E6146">VARIEDAD</text>
-    <text x="450" y="303" text-anchor="middle" font-size="12" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">diversidad de formatos,</text>
-    <text x="450" y="319" text-anchor="middle" font-size="12" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">estructuras y fuentes</text>
-  </g>
-
-  <!-- Velocidad -->
-  <g>
-    <circle cx="715" cy="280" r="118" fill="#1E1812" fill-opacity="0.08" stroke="#1E1812" stroke-width="2.5"/>
-    <text x="715" y="242" text-anchor="middle" font-size="34">⏱️</text>
-    <text x="715" y="278" text-anchor="middle" font-size="19" font-weight="bold" fill="#1E1812">VELOCIDAD</text>
-    <text x="715" y="303" text-anchor="middle" font-size="12" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">ritmo al que se generan,</text>
-    <text x="715" y="319" text-anchor="middle" font-size="12" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">necesitan o actualizan</text>
-  </g>
-
-  <text x="317.5" y="288" text-anchor="middle" font-size="22" fill="#7A6F5C" font-family="Arial, Helvetica, sans-serif">+</text>
-  <text x="582.5" y="288" text-anchor="middle" font-size="22" fill="#7A6F5C" font-family="Arial, Helvetica, sans-serif">+</text>
-
-  <rect x="130" y="470" width="640" height="72" rx="4" fill="#1E1812"/>
-  <text x="450" y="498" text-anchor="middle" font-size="13" fill="#F1E7D6" font-weight="bold" font-family="Arial, Helvetica, sans-serif">Ninguna de las tres, por separado, decide nada.</text>
-  <text x="450" y="520" text-anchor="middle" font-size="12" fill="#D9CBB0" font-family="Arial, Helvetica, sans-serif">Hay que mirarlas juntas para diagnosticar el caso de Ágora FM.</text>
-
-  <text x="450" y="588" text-anchor="middle" font-size="10.5" fill="#7A6F5C" font-style="italic" font-family="Arial, Helvetica, sans-serif">© Dra. Blanca Hernández Pardo · Datos Masivos · Unidad 1 — elaboración propia a partir de Laney (2001)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" font-family="Arial, Helvetica, sans-serif">
+<rect width="960" height="560" fill="#F1E7D6"/>
+<rect x="16" y="16" width="928" height="528" fill="none" stroke="#B8A98F" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="480.0" y="54.0" font-size="13" fill="#9E3328" text-anchor="middle" font-weight="bold" letter-spacing="3">LANEY (2001)</text>
+<text x="480.0" y="86.0" font-size="27" fill="#1F1A14" text-anchor="middle" font-weight="bold" font-family="Georgia, serif">Las tres uves de los datos masivos</text>
+<text x="480.0" y="113.0" font-size="14.5" fill="#1F1A14" text-anchor="middle">Aplicadas al archivo de Ágora FM</text>
+<text x="480.0" y="530.0" font-size="11.5" fill="#6B5E4E" text-anchor="middle" font-style="italic">© Dra. Blanca Hernández Pardo · Datos Masivos · elaboración propia a partir de Laney (2001)</text>
+<rect x="60" y="150" width="270" height="260" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M60 158 q0 -8 8 -8 h254 q8 0 8 8 v44 h-270 z" fill="#B8522B"/>
+<text x="195.0" y="184.0" font-size="21" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Volumen</text>
+<text x="195.0" y="234.0" font-size="15.5" fill="#1F1A14" text-anchor="middle" font-weight="bold">Cuántos datos hay que</text>
+<text x="195.0" y="254.5" font-size="15.5" fill="#1F1A14" text-anchor="middle" font-weight="bold">almacenar y procesar</text>
+<text x="195.0" y="292.9" font-size="12.5" fill="#9E3328" text-anchor="middle" font-weight="bold" letter-spacing="1.5">En Ágora FM</text>
+<text x="195.0" y="316.9" font-size="14.5" fill="#1F1A14" text-anchor="middle">Más de quince años de</text>
+<text x="195.0" y="336.1" font-size="14.5" fill="#1F1A14" text-anchor="middle">transcripciones, subtítulos y</text>
+<text x="195.0" y="355.2" font-size="14.5" fill="#1F1A14" text-anchor="middle">mensajes</text>
+<rect x="345" y="150" width="270" height="260" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M345 158 q0 -8 8 -8 h254 q8 0 8 8 v44 h-270 z" fill="#3F6B4C"/>
+<text x="480.0" y="184.0" font-size="21" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Variedad</text>
+<text x="480.0" y="234.0" font-size="15.5" fill="#1F1A14" text-anchor="middle" font-weight="bold">Cuántos formatos, estructuras</text>
+<text x="480.0" y="254.5" font-size="15.5" fill="#1F1A14" text-anchor="middle" font-weight="bold">y fuentes conviven</text>
+<text x="480.0" y="292.9" font-size="12.5" fill="#9E3328" text-anchor="middle" font-weight="bold" letter-spacing="1.5">En Ágora FM</text>
+<text x="480.0" y="316.9" font-size="14.5" fill="#1F1A14" text-anchor="middle">Tres tipos de texto y varias lenguas</text>
+<text x="480.0" y="336.1" font-size="14.5" fill="#1F1A14" text-anchor="middle">de emisión</text>
+<rect x="630" y="150" width="270" height="260" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<path d="M630 158 q0 -8 8 -8 h254 q8 0 8 8 v44 h-270 z" fill="#463D37"/>
+<text x="765.0" y="184.0" font-size="21" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Velocidad</text>
+<text x="765.0" y="234.0" font-size="15.5" fill="#1F1A14" text-anchor="middle" font-weight="bold">A qué ritmo se generan, se</text>
+<text x="765.0" y="254.5" font-size="15.5" fill="#1F1A14" text-anchor="middle" font-weight="bold">actualizan y se necesitan</text>
+<text x="765.0" y="292.9" font-size="12.5" fill="#9E3328" text-anchor="middle" font-weight="bold" letter-spacing="1.5">En Ágora FM</text>
+<text x="765.0" y="316.9" font-size="14.5" fill="#1F1A14" text-anchor="middle">Contenido nuevo cada semana</text>
+<rect x="60" y="432" width="840" height="74" rx="4" fill="#1F1A14" stroke="#1F1A14" stroke-width="1.6"/>
+<text x="480.0" y="462.0" font-size="15.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Las tres se miran juntas</text>
+<text x="480.0" y="487.0" font-size="13.5" fill="#E7DAC2" text-anchor="middle">Un archivo voluminoso, uniforme y estable puede no plantear ningún reto especial</text>
 </svg>

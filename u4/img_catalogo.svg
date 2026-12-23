@@ -1,37 +1,57 @@
-<svg viewBox="0 0 900 400" xmlns="http://www.w3.org/2000/svg" font-family="Georgia, 'Times New Roman', serif">
-  <rect width="900" height="400" fill="#F1E7D6"/>
-  <rect x="16" y="16" width="868" height="368" fill="none" stroke="#B5A88F" stroke-width="1.5" stroke-dasharray="4 5"/>
-  <text x="450" y="50" text-anchor="middle" font-size="12" letter-spacing="2.5" fill="#A23B2E" font-family="Arial, Helvetica, sans-serif" font-weight="bold">DATOS REALES DEL CUADERNO</text>
-  <text x="450" y="78" text-anchor="middle" font-size="20" fill="#1E1812" font-weight="bold">De archivos sueltos al catálogo con Pandas</text>
-
-  <rect x="50" y="130" width="230" height="170" rx="6" fill="#F1E7D6" stroke="#1E1812" stroke-width="2"/>
-  <text x="165" y="162" text-anchor="middle" font-size="14" fill="#1E1812" font-family="Courier New, monospace" font-weight="bold">coleccion_orellana/</text>
-  <text x="70" y="195" font-size="11.5" fill="#3A322A" font-family="Courier New, monospace">cartas/carta_001.txt</text>
-  <text x="70" y="220" font-size="11.5" fill="#3A322A" font-family="Courier New, monospace">manuscritos/ms_014.txt</text>
-  <text x="70" y="245" font-size="11.5" fill="#3A322A" font-family="Courier New, monospace">prensa/recorte_233.txt</text>
-  <text x="70" y="270" font-size="11.5" fill="#7A6F5C" font-family="Courier New, monospace">…</text>
-
-  <text x="330" y="205" text-anchor="middle" font-size="22" fill="#7A6F5C">→</text>
-  <text x="330" y="228" text-anchor="middle" font-size="10.5" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">recorrer con</text>
-  <text x="330" y="241" text-anchor="middle" font-size="10.5" fill="#3A322A" font-family="Courier New, monospace">pathlib</text>
-  <text x="330" y="254" text-anchor="middle" font-size="10.5" fill="#3A322A" font-family="Courier New, monospace">.rglob()</text>
-
-  <rect x="365" y="130" width="230" height="170" rx="6" fill="#4F7A57"/>
-  <text x="480" y="162" text-anchor="middle" font-size="14" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif" font-weight="bold">por cada archivo</text>
-  <text x="480" y="196" text-anchor="middle" font-size="12" fill="#E4EEE1" font-family="Arial, Helvetica, sans-serif">nombre</text>
-  <text x="480" y="219" text-anchor="middle" font-size="12" fill="#E4EEE1" font-family="Arial, Helvetica, sans-serif">subcarpeta</text>
-  <text x="480" y="242" text-anchor="middle" font-size="12" fill="#E4EEE1" font-family="Arial, Helvetica, sans-serif">tamaño (bytes)</text>
-  <text x="480" y="265" text-anchor="middle" font-size="12" fill="#E4EEE1" font-family="Arial, Helvetica, sans-serif">nº palabras aprox.</text>
-
-  <text x="645" y="205" text-anchor="middle" font-size="22" fill="#7A6F5C">→</text>
-  <text x="645" y="228" text-anchor="middle" font-size="10.5" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">una fila</text>
-  <text x="645" y="241" text-anchor="middle" font-size="10.5" fill="#3A322A" font-family="Arial, Helvetica, sans-serif">por documento</text>
-
-  <rect x="680" y="130" width="170" height="170" rx="6" fill="#1E1812"/>
-  <text x="765" y="170" text-anchor="middle" font-size="14" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif" font-weight="bold">catálogo</text>
-  <text x="765" y="192" text-anchor="middle" font-size="14" fill="#F1E7D6" font-family="Arial, Helvetica, sans-serif" font-weight="bold">(Pandas)</text>
-  <text x="765" y="230" text-anchor="middle" font-size="12" fill="#D9CBB0" font-family="Arial, Helvetica, sans-serif" font-style="italic">dataframe</text>
-  <text x="765" y="260" text-anchor="middle" font-size="11.5" fill="#D9CBB0" font-family="Arial, Helvetica, sans-serif">1 fila = 1 documento</text>
-
-  <text x="450" y="340" text-anchor="middle" font-size="10.5" fill="#7A6F5C" font-style="italic" font-family="Arial, Helvetica, sans-serif">© Dra. Blanca Hernández Pardo · Datos Masivos · Unidad 4 — recreación del diagrama real del manual</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 550" width="960" height="550" font-family="Arial, Helvetica, sans-serif">
+<rect width="960" height="550" fill="#F1E7D6"/>
+<rect x="16" y="16" width="928" height="518" fill="none" stroke="#B8A98F" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text x="480.0" y="54.0" font-size="13" fill="#9E3328" text-anchor="middle" font-weight="bold" letter-spacing="3">UNIDAD 4</text>
+<text x="480.0" y="86.0" font-size="27" fill="#1F1A14" text-anchor="middle" font-weight="bold" font-family="Georgia, serif">De archivos sueltos a un catálogo</text>
+<text x="480.0" y="113.0" font-size="14.5" fill="#1F1A14" text-anchor="middle">Cada documento se convierte en una fila</text>
+<text x="480.0" y="520.0" font-size="11.5" fill="#6B5E4E" text-anchor="middle" font-style="italic">© Dra. Blanca Hernández Pardo · Datos Masivos · elaboración propia</text>
+<rect x="50" y="150" width="300" height="270" rx="8" fill="#FBF6EC" stroke="#B8A98F" stroke-width="1.6"/>
+<text x="70.0" y="180.0" font-size="15.5" fill="#9E3328" text-anchor="start" font-weight="bold">coleccion_orellana/</text>
+<rect x="80" y="205" width="250" height="54" rx="8" fill="#D9CBB4" stroke="#B8A98F" stroke-width="1.6"/>
+<text x="96.0" y="228.0" font-size="15" fill="#1F1A14" text-anchor="start" font-weight="bold">cartas/</text>
+<text x="96.0" y="248.0" font-size="13.5" fill="#1F1A14" text-anchor="start">70 documentos</text>
+<rect x="80" y="273" width="250" height="54" rx="8" fill="#D9CBB4" stroke="#B8A98F" stroke-width="1.6"/>
+<text x="96.0" y="296.0" font-size="15" fill="#1F1A14" text-anchor="start" font-weight="bold">manuscritos/</text>
+<text x="96.0" y="316.0" font-size="13.5" fill="#1F1A14" text-anchor="start">40 documentos</text>
+<rect x="80" y="341" width="250" height="54" rx="8" fill="#D9CBB4" stroke="#B8A98F" stroke-width="1.6"/>
+<text x="96.0" y="364.0" font-size="15" fill="#1F1A14" text-anchor="start" font-weight="bold">prensa/</text>
+<text x="96.0" y="384.0" font-size="13.5" fill="#1F1A14" text-anchor="start">45 documentos</text>
+<line x1="360" y1="285" x2="423.0" y2="285.0" stroke="#6B5E4E" stroke-width="2.4"/>
+<polygon fill="#6B5E4E" points="430,285 419.0,291.0 419.0,279.0"/>
+<text x="395.0" y="270.0" font-size="13" fill="#6B5E4E" text-anchor="middle" font-weight="bold">Python</text>
+<text x="395.0" y="308.0" font-size="12.5" fill="#6B5E4E" text-anchor="middle">pathlib</text>
+<text x="395.0" y="325.0" font-size="12.5" fill="#6B5E4E" text-anchor="middle">+ Pandas</text>
+<rect x="440" y="190" width="150" height="40" fill="#463D37"/>
+<text x="450.0" y="216.4" font-size="14.5" fill="#FFFFFF" text-anchor="start" font-weight="bold">subcarpeta</text>
+<rect x="590" y="190" width="150" height="40" fill="#463D37"/>
+<text x="600.0" y="216.4" font-size="14.5" fill="#FFFFFF" text-anchor="start" font-weight="bold">num_documentos</text>
+<rect x="740" y="190" width="170" height="40" fill="#463D37"/>
+<text x="750.0" y="216.4" font-size="14.5" fill="#FFFFFF" text-anchor="start" font-weight="bold">palabras_totales</text>
+<rect x="440" y="230" width="150" height="40" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="450.0" y="256.4" font-size="14.5" fill="#1F1A14" text-anchor="start">cartas</text>
+<rect x="590" y="230" width="150" height="40" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="600.0" y="256.4" font-size="14.5" fill="#1F1A14" text-anchor="start">70</text>
+<rect x="740" y="230" width="170" height="40" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="750.0" y="256.4" font-size="14.5" fill="#1F1A14" text-anchor="start">18.330</text>
+<rect x="440" y="270" width="150" height="40" fill="#F4ECDD" stroke="#B8A98F" stroke-width=".6"/>
+<text x="450.0" y="296.4" font-size="14.5" fill="#1F1A14" text-anchor="start">manuscritos</text>
+<rect x="590" y="270" width="150" height="40" fill="#F4ECDD" stroke="#B8A98F" stroke-width=".6"/>
+<text x="600.0" y="296.4" font-size="14.5" fill="#1F1A14" text-anchor="start">40</text>
+<rect x="740" y="270" width="170" height="40" fill="#F4ECDD" stroke="#B8A98F" stroke-width=".6"/>
+<text x="750.0" y="296.4" font-size="14.5" fill="#1F1A14" text-anchor="start">10.772</text>
+<rect x="440" y="310" width="150" height="40" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="450.0" y="336.4" font-size="14.5" fill="#1F1A14" text-anchor="start">prensa</text>
+<rect x="590" y="310" width="150" height="40" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="600.0" y="336.4" font-size="14.5" fill="#1F1A14" text-anchor="start">45</text>
+<rect x="740" y="310" width="170" height="40" fill="#FBF6EC" stroke="#B8A98F" stroke-width=".6"/>
+<text x="750.0" y="336.4" font-size="14.5" fill="#1F1A14" text-anchor="start">12.673</text>
+<rect x="440" y="350" width="150" height="40" fill="#F4ECDD" stroke="#B8A98F" stroke-width=".6"/>
+<text x="450.0" y="376.4" font-size="14.5" fill="#9E3328" text-anchor="start" font-weight="bold">Total</text>
+<rect x="590" y="350" width="150" height="40" fill="#F4ECDD" stroke="#B8A98F" stroke-width=".6"/>
+<text x="600.0" y="376.4" font-size="14.5" fill="#9E3328" text-anchor="start" font-weight="bold">155</text>
+<rect x="740" y="350" width="170" height="40" fill="#F4ECDD" stroke="#B8A98F" stroke-width=".6"/>
+<text x="750.0" y="376.4" font-size="14.5" fill="#9E3328" text-anchor="start" font-weight="bold">41.775</text>
+<text x="675.0" y="412.0" font-size="13.5" fill="#6B5E4E" text-anchor="middle">Resumen del catálogo por subcarpeta</text>
+<rect x="60" y="436" width="840" height="48" rx="4" fill="#1F1A14" stroke="#1F1A14" stroke-width="1.6"/>
+<text x="480.0" y="466.0" font-size="15.5" fill="#FFFFFF" text-anchor="middle" font-weight="bold">Los originales no se tocan; el catálogo es un producto nuevo</text>
 </svg>

@@ -850,7 +850,7 @@ function buildTopicHtml(tema) {
     if (bare) return '<div class="im-table-bare">' + t + "</div>";
     var title = b.title || "Tabla";
     return '<button class="im-table-toggle" data-im-table="' + key + '" data-im-table-title="' + imEsc(title) + '">▤ Ver tabla: ' + imEsc(title) + "</button>" +
-      '<template data-im-table-src="' + key + '">' + t + "</template>";
+      '<template data-im-table-src="' + key + '">' + t + (b.caption ? '<p class="im-figure-caption">' + imFormatInline(b.caption) + "</p>" : "") + "</template>";
   }
   function imRenderBlocks(blocks, keyPrefix) {
     var html = "";
