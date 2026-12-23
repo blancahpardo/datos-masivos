@@ -151,7 +151,7 @@
         },
         {
          "type": "p",
-         "text": "Los propios impulsores del proyecto describen Jupyter como una herramienta para pensar y para contar historias con código y datos ({{cite:granger2021}}Granger y Pérez, 2021{{/cite}}). La idea encaja bien con lo que harás aquí. Un cuaderno bien escrito permite que quien lo abra dentro de seis meses, aunque seas tú, entienda qué se hizo, con qué código y por qué motivo. Por eso {{cite:rule2019}}Rule *et al.* (2019){{/cite}} recomiendan documentar el proceso completo, con sus decisiones y sus dudas, además de los resultados."
+         "text": "Los propios impulsores del proyecto describen Jupyter como una herramienta para pensar y para contar historias con código y datos ({{cite:granger2021}}Granger y Pérez, 2021{{/cite}}). La idea encaja bien con lo que harás aquí. Un cuaderno bien escrito permite que quien lo abra dentro de seis meses, aunque seas tú, entienda qué se hizo, con qué código y por qué motivo. Por eso {{cite:rule2019}}Rule *et al.* (2019){{/cite}} recomiendan documentar el proceso completo, incluidos los intentos que no llevaron a ninguna parte, además de los resultados."
         },
         {
          "type": "p",

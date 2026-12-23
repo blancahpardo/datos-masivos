@@ -262,7 +262,7 @@
      "blocks": [
       {
        "type": "p",
-       "text": "Para no perderse dentro de un proyecto de datos, conviene apoyarse en un modelo de trabajo. El más extendido se llama CRISP-DM (*Cross-Industry Standard Process for Data Mining*, «proceso estándar intersectorial para la minería de datos») y lo formularon {{cite:chapman2000}}Chapman *et al.* (2000){{/cite}} en una guía elaborada con experiencia de varias empresas. Más de veinte años después, {{cite:martinez2021}}Martínez-Plumed *et al.* (2021){{/cite}} constatan que sigue siendo el estándar de hecho."
+       "text": "Para no perderse dentro de un proyecto de datos, conviene apoyarse en un modelo de trabajo. El más extendido se llama CRISP-DM (*Cross-Industry Standard Process for Data Mining*, «proceso estándar intersectorial para la minería de datos») y lo formularon {{cite:chapman2000}}Chapman *et al.* (2000){{/cite}} en una guía elaborada con experiencia de varias empresas. Unos veinte años después, {{cite:martinez2021}}Martínez-Plumed *et al.* (2021){{/cite}} constatan que sigue siendo el estándar de hecho."
       },
       {
        "type": "reveal_group",
@@ -471,7 +471,7 @@
   },
   {
    "key": "laney2001",
-   "text": "Laney, D. (2001, 6 de febrero). *3-D data management: Controlling data volume, velocity, and variety* [Nota de investigación]. META Group."
+   "text": "Laney, D. (2001, 6 de febrero). *3D data management: Controlling data volume, velocity, and variety* [Nota de investigación]. META Group."
   },
   {
    "key": "martinez2021",

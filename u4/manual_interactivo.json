@@ -438,7 +438,7 @@
         },
         {
          "type": "p",
-         "text": "No es un problema exclusivo de esta copia. {{cite:gerlach2020}}Gerlach y Font-Clos (2020){{/cite}} tuvieron que construir una versión depurada de Project Gutenberg para poder usarla en estudios cuantitativos de la lengua. Por su parte, {{cite:lee2022}}Lee *et al.* (2022){{/cite}} encontraron en C4 una frase de 61 palabras repetida más de 60.000 veces, y mostraron que los modelos de lenguaje entrenados con textos duplicados tienden más a copiar literalmente. Contar bien es menos trivial de lo que parece."
+         "text": "No es un problema exclusivo de esta copia. {{cite:gerlach2020}}Gerlach y Font-Clos (2020){{/cite}} prepararon una versión normalizada de Project Gutenberg para el estudio cuantitativo de la lengua y advierten de que aun así puede contener obras repetidas, porque las distintas ediciones de un libro tienen identificadores diferentes. Por su parte, {{cite:lee2022}}Lee *et al.* (2022){{/cite}} encontraron en C4 una frase de 61 palabras repetida más de 60.000 veces, y mostraron que los modelos de lenguaje entrenados con textos duplicados tienden más a copiar literalmente. Contar bien es menos trivial de lo que parece."
         }
        ]
       }

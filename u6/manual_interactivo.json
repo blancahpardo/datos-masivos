@@ -86,7 +86,7 @@
        "blocks": [
         {
          "type": "p",
-         "text": "La genética ofrece un ejemplo que hizo sonreír a medio mundo y sonrojarse al otro medio. Excel tiene la costumbre de transformar en fecha lo que se parece a una fecha, y hay genes con nombres como SEPT2 o MARCH1. {{cite:ziemann2016}}Ziemann *et al.* (2016){{/cite}} revisaron los artículos de genómica que incluían listas de genes en Excel y hallaron nombres convertidos por error en, aproximadamente, uno de cada cinco. Cinco años después, {{cite:abeysooriya2021}}Abeysooriya *et al.* (2021){{/cite}} repitieron la revisión y el problema seguía ahí, incluso en mayor proporción. Nadie se había equivocado al pensar; el fallo se coló al pegar."
+         "text": "La genética ofrece un ejemplo que hizo sonreír a medio mundo y sonrojarse al otro medio. Excel tiene la costumbre de transformar en fecha lo que se parece a una fecha, y durante años hubo genes con nombres como SEPT2 o MARCH1, rebautizados después para evitarlo. {{cite:ziemann2016}}Ziemann *et al.* (2016){{/cite}} revisaron los artículos de genómica que incluían listas de genes en Excel y hallaron nombres convertidos por error en, aproximadamente, uno de cada cinco. Cinco años después, {{cite:abeysooriya2021}}Abeysooriya *et al.* (2021){{/cite}} ampliaron la búsqueda con un detector más fino y el problema seguía ahí, en casi uno de cada tres artículos. Nadie se había equivocado al pensar; el fallo se coló al pegar."
         },
         {
          "type": "p",

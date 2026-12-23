@@ -19,7 +19,11 @@
     },
     {
      "type": "p",
-     "text": "Conviene aclarar un punto. La consultora y el cliente son inventados, pero los mensajes no lo son. Se trata de cien tuits públicos del 1 de junio de 2020, con sus nombres de usuario. Un nombre de usuario puede identificar a una persona, y el Reglamento General de Protección de Datos incluye los identificadores en línea entre los datos personales ({{cite:rgpd2016}}Reglamento (UE) 2016/679, 2016{{/cite}}). Trabaja con ellos en tu cuaderno, no los difundas y no cites cuentas concretas en tus respuestas."
+     "text": "Conviene aclarar un punto. La consultora y el cliente son inventados, pero los mensajes no lo son. Proceden de los materiales de un curso de Python para el análisis de datos, cuyo profesor consultó la API de Twitter (la vía de acceso para programas) el 1 de junio de 2020 y pidió cien mensajes en español que respondieran a la búsqueda «madrid». No forman parte de ningún corpus publicado."
+    },
+    {
+     "type": "p",
+     "text": "Un nombre de usuario puede identificar a una persona, y el Reglamento General de Protección de Datos incluye los identificadores en línea entre los datos personales ({{cite:rgpd2016}}Reglamento (UE) 2016/679, 2016{{/cite}}). Por esa razón hemos sustituido los nombres de las cuentas por códigos como `usuario_001`, hemos vaciado los datos del perfil que no necesitas y hemos cambiado los identificadores y los enlaces. El resultado está seudonimizado, no es anónimo, porque quien buscara el texto literal de un mensaje quizá podría dar con su autor. Trabaja con la colección en tu cuaderno y no la difundas."
     },
     {
      "type": "p",
@@ -509,7 +513,7 @@
           [
            "Origen",
            "¿De dónde proceden los datos?",
-           "Cien tuits públicos del 1 de junio de 2020, en JSON"
+           "Cien tuits en español obtenidos con la búsqueda «madrid» el 1 de junio de 2020, en JSON y con las cuentas seudonimizadas"
           ],
           [
            "Composición",
@@ -614,7 +618,7 @@
       },
       {
        "term": "Por qué no se extraen conclusiones sociales ni políticas.",
-       "desc": "Cien mensajes publicados en menos de un minuto no representan a ninguna sociedad. Aunque fueran un millón, habría que preguntarse quién usa esa red y quién no, como vimos en la unidad 1."
+       "desc": "Cien mensajes publicados en menos de un minuto no representan a ninguna sociedad. Además, todos responden a una misma búsqueda, «madrid», de modo que la forma de recogerlos ya decidió de qué se hablaba, un caso claro de sesgo de selección. Aunque fueran un millón, habría que preguntarse quién usa esa red y quién no, como vimos en la unidad 1."
       },
       {
        "term": "Por qué no se eliminan registros incómodos o incompletos.",
