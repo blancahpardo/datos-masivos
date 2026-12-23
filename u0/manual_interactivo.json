@@ -77,7 +77,7 @@
           "blocks": [
             {
               "type": "p",
-              "text": "El curso se estructura en siete unidades, de U0 a U6. Cada unidad se trabaja en dos sesiones: en la primera se presenta el contenido de forma guiada; en la segunda se aplica en una práctica de aula. Antes de empezar cada unidad nueva, hay un breve cuestionario (el «5-minute-paper») que revisa lo aprendido en la unidad anterior: no es un examen, es una comprobación rápida pensada para que puedas resolver dudas antes de avanzar."
+              "text": "El curso se estructura en siete unidades, de U0 a U6. En cada unidad, el contenido se presenta en una sesión con un cuaderno principal guiado y se aplica después en una práctica, en el aula o en casa, según se indique. Al presentar cada cuaderno se abre en la web un Reto relámpago: un cuestionario breve de repaso que se hace por cuenta propia, no es un examen y no cuenta para la nota."
             },
             {
               "type": "p",
@@ -133,8 +133,8 @@
               "items": [
                 "un **manual teórico**, con el contenido explicado y aplicado a un caso profesional;",
                 "un **cuaderno principal**, que se trabaja de forma guiada en la primera sesión de la unidad;",
-                "unas **prácticas**, que se resuelven en la segunda sesión y forman parte de la evaluación continua (salvo en esta unidad);",
-                "un **5-minute-paper**, al principio de la unidad siguiente, que revisa lo aprendido."
+                "unas **prácticas**, que aplican lo trabajado en el cuaderno y forman parte de la evaluación continua (salvo en esta unidad);",
+                "un **Reto relámpago**, para repasar por tu cuenta lo aprendido."
               ]
             },
             {
