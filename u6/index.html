@@ -171,7 +171,8 @@ main { max-width:1200px; margin:0 auto; padding:48px 4vw 60px; }
 .im-modal-close { background:var(--claro); border:none; width:28px; height:28px; border-radius:50%; cursor:pointer; font-size:14px; color:var(--gris); flex:none; }
 .im-modal-close:hover { background:#E3E7E9; }
 .im-modal-body { flex:1; min-height:0; min-width:0; overflow:auto; padding:16px 20px 20px; text-align:center; }
-.im-modal-body table { min-width:max-content; }
+.im-modal-body td, .im-modal-body th { text-align:left !important; }
+.im-modal-body table { min-width:520px; }
 .im-figure { margin:6px 0 20px; }
 .im-figure-img { display:block; width:auto; max-width:100%; height:auto; max-height:82vh; margin:0 auto; border-radius:10px; box-shadow:0 4px 16px rgba(159,177,186,.35); cursor:zoom-in; }
 .im-figure-caption { font-size:12px; color:var(--humo); text-align:center; margin-top:8px; font-style:italic; }
@@ -571,7 +572,7 @@ footer { text-align:center; padding:26px 6vw 40px; font-size:11px; color:var(--h
     root.querySelectorAll("[data-im-table]").forEach(function(btn) {
       btn.addEventListener("click", function() {
         var tpl = root.querySelector('[data-im-table-src="' + btn.dataset.imTable + '"]');
-        if (tpl) imOpenModal(btn.dataset.imTableTitle, tpl.innerHTML);
+        if (tpl) imOpenModal(btn.dataset.imTableTitle, tpl.innerHTML, true);
       });
     });
     root.querySelectorAll(".im-cite").forEach(function(span) {
